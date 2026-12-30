@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vedika ❤️ Kshitij — 2 January 2027</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: linear-gradient(180deg,#ffffff 0%,#fff5f7 45%,#ffeef3 75%,#fff9f0 100%);
+    color:#5a2436; min-height:100vh; overflow-x:hidden; text-align:center;
+  }
+  .petal { position:fixed; top:-40px; font-size:22px; opacity:.85; animation:fall linear infinite; pointer-events:none; z-index:1; }
+  @keyframes fall { to { transform:translateY(110vh) rotate(320deg); } }
+  .wrap { position:relative; z-index:2; max-width:760px; margin:0 auto; padding:64px 24px 80px; }
+  .toran { font-size:30px; letter-spacing:8px; }
+  h1 { font-size:clamp(42px,9vw,76px); font-weight:normal; margin:18px 0 6px; text-shadow:0 4px 30px rgba(255,182,193,.55); }
+  h1 .heart { color:#e75480; }
+  .date { font-size:clamp(17px,3.5vw,22px); letter-spacing:4px; text-transform:uppercase; color:#c2185b; }
+  .divider { margin:30px auto; width:180px; height:2px; background:linear-gradient(90deg,transparent,#f48fb1,transparent); }
+  .card {
+    background:rgba(255,255,255,.82); border:1px solid rgba(244,143,177,.55);
+    border-radius:22px; padding:34px 30px; margin:26px 0; backdrop-filter:blur(6px);
+    box-shadow:0 18px 50px rgba(194,24,91,.14); text-align:left; line-height:1.85; font-size:18px;
+  }
+  .card h2 { text-align:center; font-weight:normal; color:#c2185b; margin-bottom:16px; font-size:26px; }
+  .card p { margin-bottom:14px; }
+  .hindi { color:#8e2447; }
+  #countdown { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin:30px 0 6px; }
+  .box { background:rgba(255,255,255,.9); border:1px solid rgba(244,143,177,.6); border-radius:16px; padding:16px 10px; width:86px; }
+  .box b { display:block; font-size:34px; color:#c2185b; }
+  .box span { font-size:12px; letter-spacing:2px; text-transform:uppercase; opacity:.85; }
+  button {
+    font-family:inherit; font-size:18px; cursor:pointer; border:none; border-radius:999px;
+    padding:15px 34px; margin:14px 6px 0; background:linear-gradient(135deg,#f8bbd0,#f48fb1);
+    color:#6d1239; font-weight:bold; box-shadow:0 10px 28px rgba(194,24,91,.22); transition:transform .15s;
+  }
+  button:hover { transform:translateY(-2px) scale(1.03); }
+  .burst { position:fixed; font-size:26px; pointer-events:none; z-index:5; animation:burst 1.4s ease-out forwards; }
+  @keyframes burst { to { transform:translate(var(--x),var(--y)) rotate(200deg); opacity:0; } }
+  footer { margin-top:44px; opacity:.9; font-size:16px; line-height:1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="toran">🌹🤍🌹🤍🌹</div>
+  <h1>Vedika <span class="heart">❤️</span> Kshitij</h1>
+  <div class="date">2 January 2027</div>
+
+  <div id="countdown">
+    <div class="box"><b id="d">–</b><span>Days</span></div>
+    <div class="box"><b id="h">–</b><span>Hours</span></div>
+    <div class="box"><b id="m">–</b><span>Minutes</span></div>
+    <div class="box"><b id="s">–</b><span>Seconds</span></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="card">
+    <h2>🌹 A Note From Kalpana</h2>
+    <p class="hindi">याद है वेदिका? दिसंबर में मुंबई में हमने तय किया था — <b>“वेदिका की शादी में जाएँगे, yayyy!”</b></p>
+    <p>And look, that day is almost here. I won't be able to be there in person, and honestly, I wanted to see a Maharashtrian wedding, meet you, meet everyone. My heart is a little sad to miss it.</p>
+    <p>I wish you a lifetime of love, laughter and togetherness, Vedika ❤️ Kshitij, take good care of my friend!</p>
+    <p><b>And yes — send lots and lots of pictures!</b> 📸 Every ritual, every smile. I'll be clapping for you from right here. 👏</p>
+  </div>
+
+  <div class="card">
+    <h2>✨ And Before I Forget…</h2>
+    <p style="text-align:center"><b>Happy New Year!</b> 🎆 You'll be busy then, so I'm saying it now itself. May the new year bring you love, happiness, and a beautiful new beginning.</p>
+  </div>
+
+  <button onclick="shower(event)">🌹 Shower Roses</button>
+  <button onclick="clap(event)">👏 Clap For Them</button>
+
+  <footer>
+    Vedika ❤️ Kshitij — 2 January 2027<br>
+    With love, from Kalpana 🌹
+  </footer>
+</div>
+
+<script>
+  // Falling petals
+  const petals = ['🌹','🤍','🌸','✨'];
+  for (let i = 0; i < 26; i++) {
+    const p = document.createElement('div');
+    p.className = 'petal';
+    p.textContent = petals[i % petals.length];
+    p.style.left = Math.random() * 100 + 'vw';
+    p.style.animationDuration = (7 + Math.random() * 8) + 's';
+    p.style.animationDelay = (-Math.random() * 12) + 's';
+    p.style.fontSize = (15 + Math.random() * 16) + 'px';
+    document.body.appendChild(p);
+  }
+
+  // Countdown to 2 January 2027, 9:00 AM IST
+  const target = new Date('2027-01-02T09:00:00+05:30').getTime();
+  function tick() {
+    let diff = Math.max(0, target - Date.now());
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor(diff / 3600000) % 24;
+    const m = Math.floor(diff / 60000) % 60;
+    const s = Math.floor(diff / 1000) % 60;
+    document.getElementById('d').textContent = d;
+    document.getElementById('h').textContent = h;
+    document.getElementById('m').textContent = m;
+    document.getElementById('s').textContent = s;
+  }
+  tick(); setInterval(tick, 1000);
+
+  // Button bursts
+  function burst(x, y, emoji, n) {
+    for (let i = 0; i < n; i++) {
+      const b = document.createElement('div');
+      b.className = 'burst';
+      b.textContent = emoji;
+      b.style.left = x + 'px'; b.style.top = y + 'px';
+      b.style.setProperty('--x', (Math.random() * 340 - 170) + 'px');
+      b.style.setProperty('--y', (-60 - Math.random() * 240) + 'px');
+      document.body.appendChild(b);
+      setTimeout(() => b.remove(), 1500);
+    }
+  }
+  function shower(e) { burst(e.clientX, e.clientY, '🌹', 22); }
+  function clap(e)   { burst(e.clientX, e.clientY, '👏', 14); burst(e.clientX, e.clientY, '❤️', 8); }
+</script>
+</body>
+</html>
